@@ -1,0 +1,1 @@
+print("This file contains write logic")
